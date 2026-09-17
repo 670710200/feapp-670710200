@@ -1,5 +1,6 @@
 import { NavLink } from "react-router-dom";
 
+
 const linkClass = ({ isActive }) =>
     isActive
         ? 'text-cyan-400 font-semibold underline underline-offset-4'
@@ -23,5 +24,7 @@ function Navbar() {
         </nav>
     );
 }
+
+
 
 export default Navbar;
